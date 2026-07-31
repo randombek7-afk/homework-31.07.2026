@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-color: #191919;
+}
+.sorcle{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #F6E59C;
+}
+.first{
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+.second{
+    position: absolute;
+    top: 200px;
+    left: 50px;
+}
+.thrid{
+    position: absolute;
+    top: 350px;
+    left: 50px;
+}
+.fourth{
+    position: absolute;
+    top: 500px;
+    left: 50px;
+}
+.fifth{
+    position: absolute;
+    top: 50px;
+    left: 200px;
+}
+.sixth{
+    position: absolute;
+    top: 200px;
+    left: 200px;
+}
+.seventh{
+    position: absolute;
+    top: 350px;
+    left: 200px;
+}
+.eighth{
+    position: absolute;
+    top: 50px;
+    left: 350px;
+}
+.ninth{
+    position: absolute;
+    top: 200px;
+    left: 350px;
+}
+.tenth{
+    position: absolute;
+    top: 50px;
+    left: 500px;
+}
